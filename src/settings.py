@@ -1,5 +1,6 @@
 """Settings and constants for portfolio optimisation."""
 from datetime import datetime
+from typing import Any
 
 # Risk parameters
 MINIMUM_ALLOCATION = 0.05  # Minimum allocation per asset (5%)
@@ -46,7 +47,7 @@ HOLIDAY_NAME_MAP = {
 }
 
 # Prophet model parameters
-PROPHET_PARAMS = {
+PROPHET_PARAMS: dict[str, Any] = {
     "yearly_seasonality": True,
     "weekly_seasonality": True,
     "daily_seasonality": False,
