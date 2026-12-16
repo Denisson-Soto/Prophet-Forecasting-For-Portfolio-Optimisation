@@ -3,7 +3,7 @@ name: Daily Portfolio Optimisation
 on:
   schedule:
     # Run daily at 9:00 AM UTC (adjust timezone as needed)
-    - cron: '0 9 * * *'
+    - cron: '15 9 * * *'
   workflow_dispatch:  # Allows manual triggering from GitHub UI
 
 jobs:
